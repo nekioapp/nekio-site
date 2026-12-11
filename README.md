@@ -2,7 +2,7 @@
 
 Kétnyelvű (EN/HU), mobilbarát, **build nélküli** statikus oldal: sima HTML, CSS és JavaScript, ezért közvetlenül GitHub Pages-en hostolható.
 
-> **Állapot:** az oldal kész, de az **űrlapok nem élesek**, amíg be nem állítod és ki nem próbálod a tárolást (lásd 3. pont). Alapállapotban az űrlap őszintén jelzi, hogy „nincs bekötve”, és nem mond semmit sikeresnek.
+> **Állapot (2026. december 11.):** a kutatás első szakasza lezárult. Az űrlapok és a Supabase-tárolás kikerült az oldalról (nincs `forms.js` és `submit.js`, a `config.js`-ben a `submission.provider` értéke `none`). A főoldal a kutatás fő tanulságait mutatja, a teljes összefoglaló a `research.html` oldalon van (EN/HU), a kapcsolat: `matchme@nekio.app`. A régi `/#candidate-form` és `/#employer-form` linkek a kutatási állapot szekcióra visznek. Az alábbi űrlapleírások (3. pont stb.) csak történeti dokumentációk, ha újra szeretnéd indítani a kutatást.
 
 ## Mappaszerkezet
 

@@ -8,7 +8,9 @@
   var CFG = window.NEKIO_CONFIG || {};
   var DICT = window.NEKIO_I18N || { en: {}, hu: {} };
   var root = document.documentElement;
-  var isPrivacyPage = document.body && document.body.getAttribute('data-page') === 'privacy';
+  var pageName = (document.body && document.body.getAttribute('data-page')) || '';
+  var isPrivacyPage = pageName === 'privacy';
+  var isSubPage = pageName !== '';   // privacy.html, research.html: no reveal animation, own title keys
 
   root.classList.add('js');
 
@@ -91,8 +93,8 @@
       });
     });
 
-    var titleKey = isPrivacyPage ? 'pv.title' : 'meta.title';
-    var descKey = isPrivacyPage ? 'pv.description' : 'meta.description';
+    var titleKey = isPrivacyPage ? 'pv.title' : (pageName === 'research' ? 'rs.title' : 'meta.title');
+    var descKey = isPrivacyPage ? 'pv.description' : (pageName === 'research' ? 'rs.description' : 'meta.description');
     document.title = t(titleKey);
     setMeta('meta[name="description"]', 'content', t(descKey));
     setMeta('meta[property="og:title"]', 'content', t(titleKey));
@@ -120,6 +122,9 @@
   var urlLang = null;
   try { urlLang = new URLSearchParams(location.search).get('lang'); } catch (e) {}
   applyLang(currentLang(), urlLang === 'hu' || urlLang === 'en');
+
+  /* ---------------------------------------------------------------- closed research forms: old deep links land on the update */
+  if (!isPrivacyPage && /^#(candidate|employer)-form$/.test(location.hash)) { location.replace('#research'); }
 
   /* ---------------------------------------------------------------- contact link */
   qsa('[data-contact-link]').forEach(function (a) {
@@ -167,7 +172,7 @@
 
   /* ---------------------------------------------------------------- reveal on scroll (progressive enhancement) */
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (!reduce && 'IntersectionObserver' in window && !isPrivacyPage) {
+  if (!reduce && 'IntersectionObserver' in window && !isSubPage) {
     var targets = qsa('.card, .principle, .option, .stages, .about__copy, .final__inner, .section__head, .note');
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) {

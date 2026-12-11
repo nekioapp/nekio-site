@@ -19,17 +19,17 @@ window.NEKIO_CONFIG = {
 
   // Bump when the privacy notice or consent wording changes materially.
   // It is stored with each submission so you know which wording the person agreed to.
-  consentVersion: '2026-10-28',
+  consentVersion: '2026-12-11',
 
   submission: {
     // 'none'     → forms refuse to send and say so (default, safe)
     // 'supabase' → insert-only REST call to your Supabase project (recommended)
     // 'endpoint' → POST JSON to a hosted form service (Formspree, Web3Forms, …)
-    provider: 'supabase',
+    provider: 'none',   // research forms are closed (December 2026)
 
     supabase: {
-      url: 'https://xvqetnxetcvadxytquql.supabase.co',
-      anonKey: 'sb_publishable_X4nlvEKvfqQG2dIucgxKZQ_3FH1beg4',   // public publishable key (insert-only via RLS)
+      url: '',
+      anonKey: '',
       candidatesTable: 'research_candidates',
       employersTable: 'research_employers'
     },

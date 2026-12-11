@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>NEKIO — You’re More Than Your CV</title>
-  <meta name="description" content="NEKIO is a candidate-first talent-matching project in its early research stage. Share your job-search experience or talk to us about hiring.">
+  <meta name="description" content="NEKIO is a candidate-first talent-matching project. Our first research phase has closed — thank you to everyone who took part.">
   <meta name="theme-color" content="#0F172A">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <link rel="canonical" href="https://nekio.app/">
@@ -15,7 +15,7 @@
   <meta property="og:site_name" content="NEKIO">
   <meta property="og:url" content="https://nekio.app/">
   <meta property="og:title" content="NEKIO — You’re More Than Your CV">
-  <meta property="og:description" content="NEKIO is a candidate-first talent-matching project in its early research stage. Share your job-search experience or talk to us about hiring.">
+  <meta property="og:description" content="NEKIO is a candidate-first talent-matching project. Our first research phase has closed — thank you to everyone who took part.">
   <meta property="og:image" content="https://nekio.app/assets/img/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -24,7 +24,7 @@
   <meta property="og:locale:alternate" content="hu_HU">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="NEKIO — You’re More Than Your CV">
-  <meta name="twitter:description" content="NEKIO is a candidate-first talent-matching project in its early research stage. Share your job-search experience or talk to us about hiring.">
+  <meta name="twitter:description" content="NEKIO is a candidate-first talent-matching project. Our first research phase has closed — thank you to everyone who took part.">
   <meta name="twitter:image" content="https://nekio.app/assets/img/og-image.png">
 
   <link rel="icon" href="favicon.ico" sizes="any">
@@ -68,7 +68,8 @@
       <nav class="nav" id="nav" aria-label="Main navigation" data-i18n-attr="aria-label:nav.primary">
         <a class="nav__link" href="#candidates" data-i18n="nav.candidates">For candidates</a>
         <a class="nav__link" href="#employers" data-i18n="nav.employers">For employers</a>
-        <a class="btn btn--primary btn--sm nav__cta" href="#research" data-i18n="nav.cta" data-track="nav_cta_click">Join the research</a>
+        <a class="nav__link" href="research.html" data-i18n="nav.research">Research</a>
+        <a class="btn btn--primary btn--sm nav__cta" href="mailto:matchme@nekio.app" data-contact-link data-i18n="nav.cta" data-track="contact_click:nav">Get in touch</a>
       </nav>
 
       <div class="site-header__tools">
@@ -93,10 +94,9 @@
           <h1 id="hero-title" data-i18n="hero.title">You’re more than your CV.</h1>
           <p class="hero__text" data-i18n="hero.text">Your next opportunity should be about more than your job title, keywords, or where you’ve worked. NEKIO is being developed to help people discover opportunities that fit their skills, experience, ambitions, and preferred way of working.</p>
           <div class="hero__actions">
-            <a class="btn btn--primary btn--lg" href="#candidate-form" data-open-form="candidate" data-track="candidate_cta_click:hero" data-i18n="hero.cta1">I’m looking for opportunities</a>
-            <a class="btn btn--ghost-dark btn--lg" href="#employer-form" data-open-form="employer" data-track="employer_cta_click:hero" data-i18n="hero.cta2">I’m hiring</a>
+            <a class="btn btn--primary btn--lg" href="mailto:matchme@nekio.app" data-contact-link data-track="contact_click:hero" data-i18n="contact.cta">Get in touch</a>
           </div>
-          <p class="status-pill"><span class="status-pill__dot" aria-hidden="true"></span><span data-i18n="hero.status">Early research stage — we’re currently talking to candidates and employers.</span></p>
+          <p class="status-pill"><span class="status-pill__dot" aria-hidden="true"></span><span data-i18n="hero.status">First research phase complete — thank you to everyone who took part.</span></p>
         </div>
 
         <!-- Abstract composition: many people (circles) and opportunities (squares); one meaningful connection. -->
@@ -156,14 +156,13 @@
     <!-- ============ TWO AUDIENCE PATHWAYS ============ -->
     <section class="section section--light" id="pathways" aria-labelledby="path-title">
       <div class="container">
-        <h2 id="path-title" class="sr-only" data-i18n="path.title">Two ways to take part</h2>
+        <h2 id="path-title" class="sr-only" data-i18n="path.title">Who NEKIO is for</h2>
         <div class="cards">
           <article class="card card--candidate" id="candidates">
             <svg class="card__icon" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><circle cx="20" cy="20" r="14" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="20" cy="20" r="5" fill="currentColor"/></svg>
             <p class="eyebrow" data-i18n="cand.eyebrow">For candidates</p>
             <h3 data-i18n="cand.title">Find work that fits you.</h3>
-            <p data-i18n="cand.text">Your skills, ambitions, and preferred way of working matter. We’re researching how to make finding the right opportunity more relevant and more human.</p>
-            <a class="btn btn--primary" href="#candidate-form" data-open-form="candidate" data-track="candidate_cta_click:card" data-i18n="cand.cta">Share your experience</a>
+            <p data-i18n="cand.text">Your skills, ambitions, and preferred way of working matter. We’re exploring how to make finding the right opportunity more relevant and more human.</p>
           </article>
 
           <article class="card card--employer" id="employers">
@@ -171,7 +170,6 @@
             <p class="eyebrow eyebrow--dark" data-i18n="emp.eyebrow">For employers</p>
             <h3 data-i18n="emp.title">Find the right people, not just the right CVs.</h3>
             <p data-i18n="emp.text">We’re exploring how to connect employers with people who have the right capabilities and are genuinely interested in the opportunity, without replacing existing hiring systems.</p>
-            <a class="btn btn--light" href="#employer-form" data-open-form="employer" data-track="employer_cta_click:card" data-i18n="emp.cta">Share our hiring challenges</a>
           </article>
         </div>
       </div>
@@ -206,7 +204,7 @@
           </li>
         </ol>
 
-        <p class="note" data-i18n="approach.note">This is the approach NEKIO is exploring — not a finished matching engine. We’re testing the idea through conversations first.</p>
+        <p class="note" data-i18n="approach.note">This is the approach NEKIO is exploring — not a finished matching engine. We began by testing the idea through conversations.</p>
       </div>
     </section>
 
@@ -214,25 +212,35 @@
     <section class="section section--navy" id="research" aria-labelledby="research-title">
       <div class="container">
         <div class="section__head section__head--wide">
-          <p class="eyebrow eyebrow--dark" data-i18n="research.eyebrow">Current research</p>
-          <h2 id="research-title" data-i18n="research.title">Help us build something that solves a real problem.</h2>
-          <p class="lead" data-i18n="research.text">NEKIO is in its early research stage. Before building the product, we’re speaking with people who have experienced job searching or hiring firsthand. We’re looking for honest experiences, difficult moments, and ideas about what could work better.</p>
+          <p class="eyebrow eyebrow--dark" data-i18n="research.eyebrow">Research results</p>
+          <h2 id="research-title" data-i18n="research.title">What we heard in the first research phase.</h2>
+          <p class="lead" data-i18n="research.text">Thank you to every candidate and employer who shared their experiences with us. Data collection has now closed and the research forms are no longer open. These are the themes that kept coming back.</p>
         </div>
 
         <div class="options">
           <div class="option">
-            <p class="option__label" data-i18n="cand.eyebrow">For candidates</p>
-            <p class="option__text" data-i18n="research.cand.text">Have you actively searched for a job in the past 1–2 years? We’d like to hear about your experience.</p>
-            <a class="btn btn--primary" href="#candidate-form" data-open-form="candidate" data-track="candidate_cta_click:research" data-i18n="research.cand.cta">Share my experience</a>
-            <p class="option__meta" data-i18n="research.cand.meta">Takes about 3 minutes · No CV needed · The conversation is optional</p>
+            <p class="option__label" data-i18n="rf1.label">A CV is not the person</p>
+            <p class="option__text" data-i18n="rf1.text">A CV shows where someone worked, but not how they think, what problems they solve or what results they achieve.</p>
           </div>
           <div class="option">
-            <p class="option__label" data-i18n="emp.eyebrow">For employers</p>
-            <p class="option__text" data-i18n="research.emp.text">Have you hired people recently? Tell us about your sourcing and hiring challenges.</p>
-            <a class="btn btn--ghost-dark" href="#employer-form" data-open-form="employer" data-track="employer_cta_click:research" data-i18n="research.emp.cta">Share our hiring challenges</a>
-            <p class="option__meta" data-i18n="research.emp.meta">Takes about 3 minutes · The conversation and the pilot are optional</p>
+            <p class="option__label" data-i18n="rf2.label">A keyword is not a competence</p>
+            <p class="option__text" data-i18n="rf2.text">Experience gained in another role or system can become invisible, even when the knowledge would transfer.</p>
+          </div>
+          <div class="option">
+            <p class="option__label" data-i18n="rf3.label">Fit works both ways</p>
+            <p class="option__text" data-i18n="rf3.text">Location, working hours, responsibility and pay decide whether a job really fits, yet they often surface late.</p>
+          </div>
+          <div class="option">
+            <p class="option__label" data-i18n="rf4.label">An application must not be a black hole</p>
+            <p class="option__text" data-i18n="rf4.text">The lack of feedback was one of the most frequently recurring problems.</p>
           </div>
         </div>
+
+        <div class="research__actions">
+          <a class="btn btn--primary" href="research.html" data-track="research_summary_click" data-i18n="research.read">Read the research summary</a>
+          <a class="btn btn--ghost-dark" href="mailto:matchme@nekio.app" data-contact-link data-track="contact_click:research" data-i18n="contact.cta">Get in touch</a>
+        </div>
+        <p class="option__meta research__note" data-i18n="research.note">Based on exploratory questionnaire feedback and personal conversations; not a representative labour-market survey.</p>
       </div>
     </section>
 
@@ -243,14 +251,14 @@
           <p class="eyebrow" data-i18n="about.eyebrow">About NEKIO</p>
           <h2 id="about-title" data-i18n="about.title">Early days, clear direction.</h2>
           <p class="lead" data-i18n="about.p1">NEKIO starts from a simple belief: people are more than the job titles and keywords on a CV, and employers are more than a job ad. Finding the right fit should take all of that into account.</p>
-          <p data-i18n="about.p2">We’re at the very beginning. Right now we’re listening — to candidates and employers — to understand what goes wrong in job searching and hiring today, and which parts are worth solving first. We’re starting with experienced professionals and employers in B2B technology, SaaS, and commercial roles.</p>
+          <p data-i18n="about.p2">We’re still at the beginning. In our first research phase we listened to candidates and employers to understand what goes wrong in job searching and hiring today, and which parts are worth solving first. We started with experienced professionals and employers in B2B technology, SaaS, and commercial roles.</p>
           <p data-i18n="about.p3">The direction we’re exploring is a candidate-first, AI-assisted approach that works alongside the hiring tools employers already use, rather than replacing them.</p>
         </div>
 
         <aside class="stages" aria-labelledby="stages-title">
           <h3 id="stages-title" class="stages__title" data-i18n="about.plan">Where we are</h3>
           <ol class="stages__list">
-            <li class="stage stage--now"><span class="stage__label" data-i18n="about.s1.label">Now</span><span data-i18n="about.s1.text">Research conversations with candidates and employers.</span></li>
+            <li class="stage stage--now"><span class="stage__label" data-i18n="about.s1.label">Now</span><span data-i18n="about.s1.text">Working through what we learned in the research.</span></li>
             <li class="stage"><span class="stage__label" data-i18n="about.s2.label">Next</span><span data-i18n="about.s2.text">Small, manually run pilots with employers who want to try it.</span></li>
             <li class="stage"><span class="stage__label" data-i18n="about.s3.label">Later</span><span data-i18n="about.s3.text">A product, shaped by what we learn.</span></li>
           </ol>
@@ -262,11 +270,10 @@
     <!-- ============ FINAL CTA ============ -->
     <section class="section section--lilac final" id="join" aria-labelledby="final-title">
       <div class="container final__inner">
-        <h2 id="final-title" data-i18n="final.title">Let’s find out what actually works.</h2>
-        <p class="lead" data-i18n="final.text">Tell us about your job search or your hiring. We’re listening first and building second.</p>
+        <h2 id="final-title" data-i18n="final.title">Thank you — and let’s stay in touch.</h2>
+        <p class="lead" data-i18n="final.text">Want to follow what comes next, or have something to add? Write to us. We listened first and build second.</p>
         <div class="final__actions">
-          <a class="btn btn--primary btn--lg" href="#candidate-form" data-open-form="candidate" data-track="candidate_cta_click:final" data-i18n="hero.cta1">I’m looking for opportunities</a>
-          <a class="btn btn--outline btn--lg" href="#employer-form" data-open-form="employer" data-track="employer_cta_click:final" data-i18n="hero.cta2">I’m hiring</a>
+          <a class="btn btn--primary btn--lg" href="mailto:matchme@nekio.app" data-contact-link data-track="contact_click:final" data-i18n="contact.cta">Get in touch</a>
         </div>
         <p class="tagline" lang="hu" data-i18n="final.tagline">Megtaláljuk, ami neked való.</p>
       </div>
@@ -280,175 +287,19 @@
         <img src="assets/img/logo-dark.png" alt="NEKIO — Megtaláljuk, ami neked való." width="570" height="202">
       </div>
       <nav class="site-footer__nav" aria-label="Footer" data-i18n-attr="aria-label:footer.nav">
+        <a href="research.html" data-i18n="nav.research">Research</a>
         <a href="privacy.html" data-i18n="footer.privacy">Privacy notice</a>
-        <a href="#research" data-contact-link data-i18n="footer.contact">Contact</a>
+        <a href="mailto:matchme@nekio.app" data-contact-link data-i18n="footer.contact">Contact</a>
       </nav>
       <p class="site-footer__note"><span data-i18n="footer.note">NEKIO is in its early research stage and is not yet a product.</span> <span data-i18n="footer.rights">© 2026 NEKIO · a project of DTA Consulting Kft.</span></p>
-      <noscript><p class="site-footer__note" data-i18n="footer.nojs">The research forms need JavaScript. Please enable it to take part.</p></noscript>
     </div>
   </footer>
 
   <!-- ============ FORM: CANDIDATES ============ -->
-  <dialog class="sheet" id="dlg-candidate" aria-labelledby="fc-title">
-    <div class="sheet__inner">
-      <button type="button" class="sheet__close" data-close aria-label="Close" data-i18n-attr="aria-label:dlg.close"><span aria-hidden="true">×</span></button>
-
-      <div class="sheet__body" data-view="form">
-        <h2 id="fc-title" data-i18n="fc.title">Share your experience</h2>
-        <p class="sheet__lede" data-i18n="fc.lede">Takes about 3 minutes. No CV upload, no account.</p>
-        <p class="setup-warning" data-setup-warning hidden data-i18n="dlg.setup"></p>
-
-        <form id="form-candidate" data-form="candidate" novalidate autocomplete="on">
-          <div class="field">
-            <label for="c-name"><span data-i18n="f.firstname">First name</span></label>
-            <input id="c-name" name="name" type="text" autocomplete="given-name" required maxlength="60">
-            <p class="field__error" id="c-name-err" hidden></p>
-          </div>
-          <div class="field">
-            <label for="c-role"><span data-i18n="fc.role">Current or most recent role</span></label>
-            <input id="c-role" name="recent_role" type="text" autocomplete="organization-title" required maxlength="160" aria-describedby="c-role-hint">
-            <p class="field__hint" id="c-role-hint" data-i18n="fc.role.hint">For example: Account Executive, Head of Sales</p>
-            <p class="field__error" id="c-role-err" hidden></p>
-          </div>
-          <div class="field">
-            <label for="c-seeking"><span data-i18n="fc.seeking">What kind of role are you looking for?</span></label>
-            <textarea id="c-seeking" name="seeking" rows="3" required maxlength="1000" aria-describedby="c-seeking-hint" placeholder="e.g. Head of Sales or Sales Director at a SaaS or fintech company, leading a team of 5–10" data-i18n-attr="placeholder:fc.seeking.ph"></textarea>
-            <p class="field__hint" id="c-seeking-hint" data-i18n="fc.seeking.hint">Role type, seniority, industry — whatever matters to you.</p>
-            <p class="field__error" id="c-seeking-err" hidden></p>
-          </div>
-          <div class="field">
-            <label for="c-location"><span data-i18n="fc.location">Location and preferred working arrangement</span> <span class="opt" data-i18n="f.optional">optional</span></label>
-            <input id="c-location" name="location_preference" type="text" maxlength="200" placeholder="e.g. Budapest, hybrid (2 days in the office)" data-i18n-attr="placeholder:fc.location.ph">
-          </div>
-          <div class="field">
-            <label for="c-frustration"><span data-i18n="fc.frustration">What has been the biggest frustration in your job search?</span></label>
-            <textarea id="c-frustration" name="frustration" rows="4" required maxlength="2000" placeholder="e.g. I sent 40 applications and most got no reply, not even a rejection." data-i18n-attr="placeholder:fc.frustration.ph"></textarea>
-            <p class="field__error" id="c-frustration-err" hidden></p>
-          </div>
-
-          <fieldset class="field choice" data-field-group="interview_willing">
-            <legend data-i18n="fc.willing">Would you like to talk to us in a 20-minute research conversation? (Your answer doesn’t commit you to anything.)</legend>
-            <div class="choice__row">
-              <label class="pill"><input type="radio" name="interview_willing" value="yes" required><span data-i18n="f.yes">Yes</span></label>
-              <label class="pill"><input type="radio" name="interview_willing" value="no"><span data-i18n="f.no">No</span></label>
-            </div>
-            <p class="field__error" id="c-willing-err" hidden></p>
-          </fieldset>
-
-          <div class="field" id="c-email-wrap" hidden>
-            <label for="c-email"><span data-i18n="fc.email">E-mail address</span></label>
-            <input id="c-email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="254" aria-describedby="c-email-hint">
-            <p class="field__hint" id="c-email-hint" data-i18n="fc.email.hint">We only use it to arrange the conversation.</p>
-            <p class="field__error" id="c-email-err" hidden></p>
-          </div>
-
-          <div class="field consent">
-            <label class="check"><input type="checkbox" name="consent" value="yes" required><span data-i18n-html="fc.consent">I have read the <a href="privacy.html" target="_blank" rel="noopener">privacy notice</a> and agree that NEKIO may use my answers for the research and for aggregated analysis, and to contact me about this research and a possible later pilot.</span></label>
-            <p class="field__error" id="c-consent-err" hidden></p>
-          </div>
-
-          <div class="hp" aria-hidden="true"><label>Leave this field empty<input type="text" name="nk_hp" tabindex="-1" autocomplete="off"></label></div>
-
-          <p class="form-status" role="status" aria-live="polite" data-status></p>
-          <button type="submit" class="btn btn--primary btn--block" data-submit data-i18n="fc.submit">Share my experience</button>
-        </form>
-      </div>
-
-      <div class="sheet__success" data-view="success" hidden tabindex="-1">
-        <svg class="sheet__tick" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><circle cx="24" cy="24" r="21" fill="none" stroke="currentColor" stroke-width="3"/><path d="M15 25l6 6 12-14" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <h2 data-i18n="fc.success.title">Thank you!</h2>
-        <p data-i18n="fc.success">Thank you for helping our research – we hope we can help you soon too! If you said you’d be happy to talk, we’ll be in touch.</p>
-        <button type="button" class="btn btn--primary" data-close data-i18n="dlg.closeBtn">Close</button>
-      </div>
-    </div>
-  </dialog>
-
-  <!-- ============ FORM: EMPLOYERS ============ -->
-  <dialog class="sheet" id="dlg-employer" aria-labelledby="fe-title">
-    <div class="sheet__inner">
-      <button type="button" class="sheet__close" data-close aria-label="Close" data-i18n-attr="aria-label:dlg.close"><span aria-hidden="true">×</span></button>
-
-      <div class="sheet__body" data-view="form">
-        <h2 id="fe-title" data-i18n="fe.title">Share our hiring challenges</h2>
-        <p class="sheet__lede" data-i18n="fe.lede">Takes about 3 minutes. We’ll follow up to talk about your real hiring needs.</p>
-        <p class="setup-warning" data-setup-warning hidden data-i18n="dlg.setup"></p>
-
-        <form id="form-employer" data-form="employer" novalidate autocomplete="on">
-          <div class="field">
-            <label for="e-name"><span data-i18n="f.firstname">First name</span></label>
-            <input id="e-name" name="name" type="text" autocomplete="given-name" required maxlength="60">
-            <p class="field__error" id="e-name-err" hidden></p>
-          </div>
-          <div class="field field--split">
-            <div>
-              <label for="e-company"><span data-i18n="fe.company">Company</span></label>
-              <input id="e-company" name="company" type="text" autocomplete="organization" required maxlength="160">
-              <p class="field__error" id="e-company-err" hidden></p>
-            </div>
-            <div>
-              <label for="e-title"><span data-i18n="fe.jobtitle">Job title</span></label>
-              <input id="e-title" name="job_title" type="text" autocomplete="organization-title" required maxlength="160">
-              <p class="field__error" id="e-title-err" hidden></p>
-            </div>
-          </div>
-          <div class="field">
-            <label for="e-roles"><span data-i18n="fe.roles">What roles are you currently hiring for or struggling to fill?</span></label>
-            <textarea id="e-roles" name="roles" rows="3" required maxlength="1000" placeholder="e.g. Senior sales manager (open for 3 months), two backend developers" data-i18n-attr="placeholder:fe.roles.ph"></textarea>
-            <p class="field__error" id="e-roles-err" hidden></p>
-          </div>
-          <div class="field">
-            <label for="e-ats"><span data-i18n="fe.ats">Which ATS or hiring system do you use?</span> <span class="opt" data-i18n="f.optional">optional</span></label>
-            <input id="e-ats" name="ats" type="text" maxlength="160" placeholder="e.g. a dedicated recruiting system, or spreadsheets and e-mail" data-i18n-attr="placeholder:fe.ats.ph">
-          </div>
-          <div class="field">
-            <label for="e-challenge"><span data-i18n="fe.challenge">What is your biggest challenge when finding suitable candidates?</span></label>
-            <textarea id="e-challenge" name="challenge" rows="4" required maxlength="2000" placeholder="e.g. We get many applications, but few match the profile and screening takes too much time." data-i18n-attr="placeholder:fe.challenge.ph"></textarea>
-            <p class="field__error" id="e-challenge-err" hidden></p>
-          </div>
-
-          <fieldset class="field choice" data-field-group="pilot_interest">
-            <legend data-i18n="fe.pilot">Would you consider testing an early, manually operated pilot?</legend>
-            <div class="choice__row">
-              <label class="pill"><input type="radio" name="pilot_interest" value="yes" required><span data-i18n="f.yes">Yes</span></label>
-              <label class="pill"><input type="radio" name="pilot_interest" value="no"><span data-i18n="f.no">No</span></label>
-              <label class="pill"><input type="radio" name="pilot_interest" value="maybe"><span data-i18n="f.maybe">Maybe</span></label>
-            </div>
-            <p class="field__error" id="e-pilot-err" hidden></p>
-          </fieldset>
-
-          <div class="field" id="e-email-wrap" hidden>
-            <label for="e-email"><span data-i18n="fe.email">Work email</span></label>
-            <input id="e-email" name="email" type="email" inputmode="email" autocomplete="work email" maxlength="254" aria-describedby="e-email-hint">
-            <p class="field__hint" id="e-email-hint" data-i18n="fe.email.hint">Please use your company address.</p>
-            <p class="field__error" id="e-email-err" hidden></p>
-          </div>
-
-          <div class="field consent">
-            <label class="check"><input type="checkbox" name="consent" value="yes" required><span data-i18n-html="fe.consent">I have read the <a href="privacy.html" target="_blank" rel="noopener">privacy notice</a> and agree that NEKIO may use my answers for the research and for aggregated analysis, and to contact me about this research and a possible later pilot.</span></label>
-            <p class="field__error" id="e-consent-err" hidden></p>
-          </div>
-
-          <div class="hp" aria-hidden="true"><label>Leave this field empty<input type="text" name="nk_hp" tabindex="-1" autocomplete="off"></label></div>
-
-          <p class="form-status" role="status" aria-live="polite" data-status></p>
-          <button type="submit" class="btn btn--primary btn--block" data-submit data-i18n="fe.submit">Share our hiring challenges</button>
-        </form>
-      </div>
-
-      <div class="sheet__success" data-view="success" hidden tabindex="-1">
-        <svg class="sheet__tick" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><circle cx="24" cy="24" r="21" fill="none" stroke="currentColor" stroke-width="3"/><path d="M15 25l6 6 12-14" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <h2 data-i18n="fe.success.title">Thank you!</h2>
-        <p data-i18n="fe.success">Thank you for helping our research – we hope we can help you soon too! If you left your e-mail address, we’ll be in touch.</p>
-        <button type="button" class="btn btn--primary" data-close data-i18n="dlg.closeBtn">Close</button>
-      </div>
-    </div>
-  </dialog>
 
   <script src="assets/js/config.js"></script>
   <script src="assets/js/i18n-data.js"></script>
   <script src="assets/js/app.js"></script>
-  <script src="assets/js/submit.js"></script>
-  <script src="assets/js/forms.js"></script>
   <script data-goatcounter="https://nekio.goatcounter.com/count"
           async src="//gc.zgo.at/count.js"></script>
 </body>
